@@ -1,9 +1,8 @@
 aid: amazon-iot-core
 name: Amazon IoT Core
-description: AWS IoT Core is a managed cloud service that lets connected devices easily
-  and securely interact with cloud applications and other devices. It can support
-  billions of devices and trillions of messages, routing those messages to AWS endpoints
-  and other devices reliably and securely.
+description: AWS IoT Core is a managed cloud service that lets connected devices easily and securely interact with cloud applications and other
+  devices. It can support billions of devices and trillions of messages, routing those messages to AWS endpoints and other devices reliably and
+  securely.
 type: Index
 deliveryModel:
   model: saas
@@ -32,7 +31,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-iot-core.png
 tags:
@@ -51,1299 +50,50 @@ url: https://raw.githubusercontent.com/api-evangelist/amazon-iot-core/refs/heads
 created: '2026-03-16'
 modified: '2026-05-19'
 specificationVersion: '0.23'
-apis:
-- aid: amazon-iot-core:amazon-iot-core-accept-certificate-transfer-api
-  name: Amazon IoT Core Accept Certificate Transfer API
-  description: >-
-    The Accept Certificate Transfer API from Amazon IoT Core — 1 operation(s) for accept certificate transfer.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Accept Certificate Transfer
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-accept-certificate-transfer-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-active-violations-api
-  name: Amazon IoT Core Active Violations API
-  description: The Active Violations API from Amazon IoT Core — 1 operation(s) for active violations.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Active Violations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-active-violations-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-attached-policies-api
-  name: Amazon IoT Core Attached Policies API
-  description: The Attached Policies API from Amazon IoT Core — 1 operation(s) for attached policies.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Attached Policies
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-attached-policies-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-audit-api
-  name: Amazon IoT Core Audit API
-  description: The Audit API from Amazon IoT Core — 19 operation(s) for audit.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Audit
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-audit-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-authorizer-api
-  name: Amazon IoT Core Authorizer API
-  description: The Authorizer API from Amazon IoT Core — 2 operation(s) for authorizer.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Authorizer
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-authorizer-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-authorizers-api
-  name: Amazon IoT Core Authorizers API
-  description: The Authorizers API from Amazon IoT Core — 1 operation(s) for authorizers.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Authorizers
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-authorizers-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-behavior-model-training-api
-  name: Amazon IoT Core Behavior Model Training API
-  description: >-
-    The Behavior Model Training API from Amazon IoT Core — 1 operation(s) for behavior model training.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Behavior Model Training
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-behavior-model-training-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-billing-groups-api
-  name: Amazon IoT Core Billing Groups API
-  description: The Billing Groups API from Amazon IoT Core — 5 operation(s) for billing groups.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Billing Groups
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-billing-groups-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-cacertificate-api
-  name: Amazon IoT Core Cacertificate API
-  description: The Cacertificate API from Amazon IoT Core — 2 operation(s) for cacertificate.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Cacertificate
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-cacertificate-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-cacertificates-api
-  name: Amazon IoT Core Cacertificates API
-  description: The Cacertificates API from Amazon IoT Core — 1 operation(s) for cacertificates.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Cacertificates
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-cacertificates-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-cancel-certificate-transfer-api
-  name: Amazon IoT Core Cancel Certificate Transfer API
-  description: >-
-    The Cancel Certificate Transfer API from Amazon IoT Core — 1 operation(s) for cancel certificate transfer.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Cancel Certificate Transfer
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-cancel-certificate-transfer-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-certificate-api
-  name: Amazon IoT Core Certificate API
-  description: The Certificate API from Amazon IoT Core — 2 operation(s) for certificate.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Certificate
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-certificate-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-certificates-api
-  name: Amazon IoT Core Certificates API
-  description: The Certificates API from Amazon IoT Core — 3 operation(s) for certificates.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Certificates
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-certificates-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-certificates-by-ca-api
-  name: Amazon IoT Core Certificates By Ca API
-  description: The Certificates By Ca API from Amazon IoT Core — 1 operation(s) for certificates by ca.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Certificates By Ca
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-certificates-by-ca-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-certificates-out-going-api
-  name: Amazon IoT Core Certificates Out Going API
-  description: >-
-    The Certificates Out Going API from Amazon IoT Core — 1 operation(s) for certificates out going.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Certificates Out Going
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-certificates-out-going-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-confirmdestination-api
-  name: Amazon IoT Core Confirmdestination API
-  description: The Confirmdestination API from Amazon IoT Core — 1 operation(s) for confirmdestination.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Confirmdestination
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-confirmdestination-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-custom-metric-api
-  name: Amazon IoT Core Custom Metric API
-  description: The Custom Metric API from Amazon IoT Core — 1 operation(s) for custom metric.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Custom Metric
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-custom-metric-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-custom-metrics-api
-  name: Amazon IoT Core Custom Metrics API
-  description: The Custom Metrics API from Amazon IoT Core — 1 operation(s) for custom metrics.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Custom Metrics
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-custom-metrics-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-default-authorizer-api
-  name: Amazon IoT Core Default Authorizer API
-  description: The Default Authorizer API from Amazon IoT Core — 1 operation(s) for default authorizer.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Default Authorizer
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-default-authorizer-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-destinations-api
-  name: Amazon IoT Core Destinations API
-  description: The Destinations API from Amazon IoT Core — 2 operation(s) for destinations.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Destination
-  tags_raw:
-  - Destinations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-destinations-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-detect-api
-  name: Amazon IoT Core Detect API
-  description: The Detect API from Amazon IoT Core — 4 operation(s) for detect.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Detect
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-detect-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-dimensions-api
-  name: Amazon IoT Core Dimensions API
-  description: The Dimensions API from Amazon IoT Core — 2 operation(s) for dimensions.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Dimensions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-dimensions-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-dynamic-thing-groups-api
-  name: Amazon IoT Core Dynamic Thing Groups API
-  description: >-
-    The Dynamic Thing Groups API from Amazon IoT Core — 1 operation(s) for dynamic thing groups.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Dynamic Thing Groups
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-dynamic-thing-groups-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-effective-policies-api
-  name: Amazon IoT Core Effective Policies API
-  description: The Effective Policies API from Amazon IoT Core — 1 operation(s) for effective policies.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Effective Policies
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-effective-policies-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-endpoint-api
-  name: Amazon IoT Core Endpoint API
-  description: The Endpoint API from Amazon IoT Core — 1 operation(s) for endpoint.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags: []
-  tags_raw:
-  - Endpoint
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-endpoint-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-event-configurations-api
-  name: Amazon IoT Core Event Configurations API
-  description: >-
-    The Event Configurations API from Amazon IoT Core — 1 operation(s) for event configurations.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Event Configurations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-event-configurations-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-fleet-metric-api
-  name: Amazon IoT Core Fleet Metric API
-  description: The Fleet Metric API from Amazon IoT Core — 1 operation(s) for fleet metric.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Fleet Metric
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-fleet-metric-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-fleet-metrics-api
-  name: Amazon IoT Core Fleet Metrics API
-  description: The Fleet Metrics API from Amazon IoT Core — 1 operation(s) for fleet metrics.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Fleet Metrics
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-fleet-metrics-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-indexing-api
-  name: Amazon IoT Core Indexing API
-  description: The Indexing API from Amazon IoT Core — 1 operation(s) for indexing.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Indexing
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-indexing-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-indices-api
-  name: Amazon IoT Core Indices API
-  description: The Indices API from Amazon IoT Core — 7 operation(s) for indices.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Indices
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-indices-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-job-templates-api
-  name: Amazon IoT Core Job Templates API
-  description: The Job Templates API from Amazon IoT Core — 2 operation(s) for job templates.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Job Templates
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-job-templates-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-jobs-api
-  name: Amazon IoT Core Jobs API
-  description: The Jobs API from Amazon IoT Core — 6 operation(s) for jobs.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Job
-  tags_raw:
-  - Jobs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-jobs-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-keys-and-certificate-api
-  name: Amazon IoT Core Keys And Certificate API
-  description: >-
-    The Keys And Certificate API from Amazon IoT Core — 1 operation(s) for keys and certificate.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Keys And Certificate
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-keys-and-certificate-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-managed-job-templates-api
-  name: Amazon IoT Core Managed Job Templates API
-  description: >-
-    The Managed Job Templates API from Amazon IoT Core — 2 operation(s) for managed job templates.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Managed Job Templates
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-managed-job-templates-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-mitigationactions-api
-  name: Amazon IoT Core Mitigationactions API
-  description: The Mitigationactions API from Amazon IoT Core — 2 operation(s) for mitigationactions.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Mitigationactions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-mitigationactions-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-policies-api
-  name: Amazon IoT Core Policies API
-  description: The Policies API from Amazon IoT Core — 4 operation(s) for policies.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Policies
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-policies-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-policy-targets-api
-  name: Amazon IoT Core Policy Targets API
-  description: The Policy Targets API from Amazon IoT Core — 1 operation(s) for policy targets.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Policy Targets
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-policy-targets-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-principal-policies-api
-  name: Amazon IoT Core Principal Policies API
-  description: The Principal Policies API from Amazon IoT Core — 1 operation(s) for principal policies.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Principal Policies
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-principal-policies-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-principals-api
-  name: Amazon IoT Core Principals API
-  description: The Principals API from Amazon IoT Core — 1 operation(s) for principals.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Principals
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-principals-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-provisioning-templates-api
-  name: Amazon IoT Core Provisioning Templates API
-  description: >-
-    The Provisioning Templates API from Amazon IoT Core — 5 operation(s) for provisioning templates.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Provisioning Templates
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-provisioning-templates-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-registrationcode-api
-  name: Amazon IoT Core Registrationcode API
-  description: The Registrationcode API from Amazon IoT Core — 1 operation(s) for registrationcode.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Registrationcode
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-registrationcode-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-reject-certificate-transfer-api
-  name: Amazon IoT Core Reject Certificate Transfer API
-  description: >-
-    The Reject Certificate Transfer API from Amazon IoT Core — 1 operation(s) for reject certificate transfer.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Reject Certificate Transfer
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-reject-certificate-transfer-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-role-aliases-api
-  name: Amazon IoT Core Role Aliases API
-  description: The Role Aliases API from Amazon IoT Core — 2 operation(s) for role aliases.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Role Aliases
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-role-aliases-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-rules-api
-  name: Amazon IoT Core Rules API
-  description: The Rules API from Amazon IoT Core — 4 operation(s) for rules.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Rules
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-rules-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-security-profile-behaviors-api
-  name: Amazon IoT Core Security Profile Behaviors API
-  description: >-
-    The Security Profile Behaviors API from Amazon IoT Core — 1 operation(s) for security profile behaviors.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Security Profile Behaviors
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-security-profile-behaviors-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-security-profiles-api
-  name: Amazon IoT Core Security Profiles API
-  description: The Security Profiles API from Amazon IoT Core — 4 operation(s) for security profiles.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Security Profiles
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-security-profiles-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-shadows-api
-  name: Amazon IoT Core Shadows API
-  description: Operations for managing device shadows
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Shadows
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-shadows-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-streams-api
-  name: Amazon IoT Core Streams API
-  description: The Streams API from Amazon IoT Core — 2 operation(s) for streams.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Streams
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-streams-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-tags-api
-  name: Amazon IoT Core Tags API
-  description: The Tags API from Amazon IoT Core — 1 operation(s) for tags.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Tags
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-tags-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-target-policies-api
-  name: Amazon IoT Core Target Policies API
-  description: The Target Policies API from Amazon IoT Core — 1 operation(s) for target policies.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Target Policies
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-target-policies-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-test-authorization-api
-  name: Amazon IoT Core Test Authorization API
-  description: The Test Authorization API from Amazon IoT Core — 1 operation(s) for test authorization.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Test Authorization
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-test-authorization-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-thing-groups-api
-  name: Amazon IoT Core Thing Groups API
-  description: The Thing Groups API from Amazon IoT Core — 6 operation(s) for thing groups.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Thing Groups
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-thing-groups-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-thing-registration-tasks-api
-  name: Amazon IoT Core Thing Registration Tasks API
-  description: >-
-    The Thing Registration Tasks API from Amazon IoT Core — 4 operation(s) for thing registration tasks.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Thing Registration Tasks
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-thing-registration-tasks-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-thing-types-api
-  name: Amazon IoT Core Thing Types API
-  description: The Thing Types API from Amazon IoT Core — 3 operation(s) for thing types.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Thing Types
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-thing-types-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-things-api
-  name: Amazon IoT Core Things API
-  description: The Things API from Amazon IoT Core — 9 operation(s) for things.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Things
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-things-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-transfer-certificate-api
-  name: Amazon IoT Core Transfer Certificate API
-  description: >-
-    The Transfer Certificate API from Amazon IoT Core — 1 operation(s) for transfer certificate.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Transfer Certificate
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-transfer-certificate-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-untag-api
-  name: Amazon IoT Core Untag API
-  description: The Untag API from Amazon IoT Core — 1 operation(s) for untag.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Untag
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-untag-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-violations-api
-  name: Amazon IoT Core Violations API
-  description: The Violations API from Amazon IoT Core — 1 operation(s) for violations.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Violations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-violations-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-metric-values-api
-  name: Amazon IoT Core Metric Values API
-  description: The Metric Values API from Amazon IoT Core — 1 operation(s) for metric values.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Metric Values
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-metric-values-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-policy-principals-api
-  name: Amazon IoT Core Policy Principals API
-  description: The Policy Principals API from Amazon IoT Core — 1 operation(s) for policy principals.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Policy Principals
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-policy-principals-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-security-profiles-for-target-api
-  name: Amazon IoT Core Security Profiles For Target API
-  description: >-
-    The Security Profiles For Target API from Amazon IoT Core — 1 operation(s) for security profiles for
-    target.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Security Profiles For Target
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-security-profiles-for-target-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-violation-events-api
-  name: Amazon IoT Core Violation Events API
-  description: The Violation Events API from Amazon IoT Core — 1 operation(s) for violation events.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Violation Events
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-violation-events-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-v2-logging-level-api
-  name: Amazon IoT Core V2 Logging Level API
-  description: The V2 Logging Level API from Amazon IoT Core — 2 operation(s) for v2 logging level.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - V2 Logging Level
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-v2-logging-level-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-certificate-providers-api
-  name: Amazon IoT Core Iot Core Certificate Providers API
-  description: >-
-    The Iot Core Certificate Providers API from Amazon IoT Core — 2 operation(s) for iot core certificate
-    providers.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Iot Core Certificate Providers
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-certificate-providers-api-openapi.yml
-- aid: amazon-iot-core:amazon-iot-core-command-executions-api
-  name: Amazon IoT Core Iot Core Command Executions API
-  description: >-
-    The Iot Core Command Executions API from Amazon IoT Core — 2 operation(s) for iot core command executions.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Iot Core Command Executions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-command-executions-api-openapi.yml
-- aid: amazon-iot-core:amazon-iot-core-commands-api
-  name: Amazon IoT Core Iot Core Commands API
-  description: The Iot Core Commands API from Amazon IoT Core — 2 operation(s) for iot core commands.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Iot Core Commands
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-commands-api-openapi.yml
-- aid: amazon-iot-core:amazon-iot-core-operations-api
-  name: Amazon IoT Core Iot Core Operations API
-  description: >-
-    The Iot Core Operations API from Amazon IoT Core — 13 operation(s) for iot core operations.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Iot Core Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-operations-api-openapi.yml
-- aid: amazon-iot-core:amazon-iot-core-packages-api
-  name: Amazon IoT Core Iot Core Packages API
-  description: The Iot Core Packages API from Amazon IoT Core — 2 operation(s) for iot core packages.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Iot Core Packages
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-packages-api-openapi.yml
-- aid: amazon-iot-core:amazon-iot-core-versions-api
-  name: Amazon IoT Core Iot Core Versions API
-  description: The Iot Core Versions API from Amazon IoT Core — 2 operation(s) for iot core versions.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Iot Core Versions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-versions-api-openapi.yml
-- aid: amazon-iot-core:amazon-iot-core-domain-configurations-api
-  name: Amazon IoT Core Domain Configurations API
-  description: >-
-    The Domain Configurations API from Amazon IoT Core — 2 operation(s) for domain configurations.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Domain Configurations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-domain-configurations-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-logging-options-api
-  name: Amazon IoT Core Logging Options API
-  description: The Logging Options API from Amazon IoT Core — 1 operation(s) for logging options.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - Logging Options
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-logging-options-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-ota-updates-api
-  name: Amazon IoT Core OTA Updates API
-  description: The OTA Updates API from Amazon IoT Core — 2 operation(s) for ota updates.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - OTA Updates
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-ota-updates-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
-- aid: amazon-iot-core:amazon-iot-core-v2-logging-options-api
-  name: Amazon IoT Core V2 Logging Options API
-  description: The V2 Logging Options API from Amazon IoT Core — 1 operation(s) for v2 logging options.
-  humanURL: https://aws.amazon.com/iot-core/
-  baseURL: https://iot.amazonaws.com
-  tags:
-  - V2 Logging Options
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-core-v2-logging-options-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot/latest/apireference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-core/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-core/faqs/
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
 common:
+- type: Spectral
+  url: rules/amazon-iot-core-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-iot-core-rules.yml
+- type: Spectral
+  url: rules/amazon-iot-core-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-iot-core-vocabulary.yml
+- type: Webhooks
+  url: asyncapi/amazon-iot-core-webhooks.yml
+- type: DataModel
+  url: data-model/amazon-iot-core-data-model.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-iot-core-error-codes.yml
+- type: ErrorCatalog
+  url: errors/amazon-iot-core-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-iot-core-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-iot-core-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-iot-core-security.txt
+- type: WellKnown
+  url: well-known/amazon-iot-core-well-known.yml
+- type: Hosts
+  url: hosts/amazon-iot-core-hosts.yml
+- type: Vendors
+  url: vendors/amazon-iot-core-vendors.yml
+- type: SDKs
+  url: packages/amazon-iot-core-packages.yml
+- type: Packages
+  url: packages/amazon-iot-core-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: RateLimits
   url: rate-limits/amazon-iot-core-rate-limits.yml
 - type: FinOps
@@ -1402,23 +152,19 @@ common:
 - type: Features
   data:
   - name: Secure Device Connectivity
-    description: Connects IoT devices to AWS using MQTT, HTTPS, and WebSocket protocols
-      with mutual TLS authentication.
+    description: Connects IoT devices to AWS using MQTT, HTTPS, and WebSocket protocols with mutual TLS authentication.
   - name: Message Broker
-    description: Scales to billions of messages per day with a fully managed MQTT
-      message broker.
+    description: Scales to billions of messages per day with a fully managed MQTT message broker.
   - name: Rules Engine
     description: Routes device messages to 15+ AWS services based on SQL-like rules.
   - name: Device Shadow
-    description: Maintains a persistent virtual representation of each device for
-      state management.
+    description: Maintains a persistent virtual representation of each device for state management.
   - name: Fleet Indexing
     description: Index and search all IoT things and their attributes at scale.
 - type: UseCases
   data:
   - name: Industrial IoT
-    description: Connect factory equipment to AWS for real-time monitoring and predictive
-      maintenance.
+    description: Connect factory equipment to AWS for real-time monitoring and predictive maintenance.
   - name: Smart Home
     description: Build connected home devices with secure two-way communication.
   - name: Asset Tracking
@@ -1426,16 +172,1965 @@ common:
 - type: Integrations
   data:
   - name: AWS Lambda
-    description: Trigger serverless functions from IoT device messages with Rules
-      Engine.
+    description: Trigger serverless functions from IoT device messages with Rules Engine.
   - name: Amazon Kinesis
     description: Stream IoT telemetry data to Kinesis for real-time analytics.
   - name: Amazon S3
     description: Store device messages and data in S3 using IoT Rules.
   - name: Amazon DynamoDB
     description: Write device state data to DynamoDB tables with IoT Rules.
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+- type: UsageTerms
+  url: terms/amazon-iot-core-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-iot-core-compliance.yml
+apis:
+- aid: amazon-iot-core:amazon-iot-core-accept-certificate-transfer-api
+  name: Amazon IoT Core Accept Certificate Transfer API
+  description: The Accept Certificate Transfer API from Amazon IoT Core — 1 operation(s) for accept certificate transfer.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Accept Certificate Transfer
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-accept-certificate-transfer-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-accept-certificate-transfer-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-active-violations-api
+  name: Amazon IoT Core Active Violations API
+  description: The Active Violations API from Amazon IoT Core — 1 operation(s) for active violations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Active Violations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-active-violations-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-active-violations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-active-violations-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-attached-policies-api
+  name: Amazon IoT Core Attached Policies API
+  description: The Attached Policies API from Amazon IoT Core — 1 operation(s) for attached policies.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Attached Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-attached-policies-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-attached-policies-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-attached-policies-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-audit-api
+  name: Amazon IoT Core Audit API
+  description: The Audit API from Amazon IoT Core — 19 operation(s) for audit.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Audit
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-audit-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-scheduled-audit-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-scheduled-audit-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-audit-findings-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-scheduled-audit-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-account-audit-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-audit-mitigation-actions-task-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-authorizer-api
+  name: Amazon IoT Core Authorizer API
+  description: The Authorizer API from Amazon IoT Core — 2 operation(s) for authorizer.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Authorizer
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-authorizer-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-authorizer-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-authorizer-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-test-invoke-authorizer-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-test-invoke-authorizer-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-authorizers-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-authorizers-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-authorizers-api
+  name: Amazon IoT Core Authorizers API
+  description: The Authorizers API from Amazon IoT Core — 1 operation(s) for authorizers.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Authorizers
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-authorizers-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-authorizers-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-authorizers-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-behavior-model-training-api
+  name: Amazon IoT Core Behavior Model Training API
+  description: The Behavior Model Training API from Amazon IoT Core — 1 operation(s) for behavior model training.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Behavior Model Training
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-behavior-model-training-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-behavior-model-training-summaries-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-behavior-model-training-summaries-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-billing-groups-api
+  name: Amazon IoT Core Billing Groups API
+  description: The Billing Groups API from Amazon IoT Core — 5 operation(s) for billing groups.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Billing Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-billing-groups-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-billing-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-billing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-add-thing-to-billing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-billing-groups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-things-in-billing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-billing-group-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-cacertificate-api
+  name: Amazon IoT Core Cacertificate API
+  description: The Cacertificate API from Amazon IoT Core — 2 operation(s) for cacertificate.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Cacertificate
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-cacertificate-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-cacertificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-cacertificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-cacertificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-cacertificate-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-cacertificate-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-cacertificate-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-cacertificates-api
+  name: Amazon IoT Core Cacertificates API
+  description: The Cacertificates API from Amazon IoT Core — 1 operation(s) for cacertificates.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Cacertificates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-cacertificates-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-cacertificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-cacertificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-cacertificates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-cacertificates-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-cacertificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-cacertificate-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-cancel-certificate-transfer-api
+  name: Amazon IoT Core Cancel Certificate Transfer API
+  description: The Cancel Certificate Transfer API from Amazon IoT Core — 1 operation(s) for cancel certificate transfer.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Cancel Certificate Transfer
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-cancel-certificate-transfer-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-cancel-certificate-transfer-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-certificate-api
+  name: Amazon IoT Core Certificate API
+  description: The Certificate API from Amazon IoT Core — 2 operation(s) for certificate.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Certificate
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-certificate-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-certificate-without-carequest-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-certificate-without-caresponse-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-certificate-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-certificates-api
+  name: Amazon IoT Core Certificates API
+  description: The Certificates API from Amazon IoT Core — 3 operation(s) for certificates.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Certificates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-certificates-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-certificate-from-csr-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-certificates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-register-certificate-without-carequest-schema.json
+- aid: amazon-iot-core:amazon-iot-core-certificates-by-ca-api
+  name: Amazon IoT Core Certificates By Ca API
+  description: The Certificates By Ca API from Amazon IoT Core — 1 operation(s) for certificates by ca.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Certificates By Ca
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-certificates-by-ca-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-certificates-by-carequest-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-certificates-by-caresponse-schema.json
+- aid: amazon-iot-core:amazon-iot-core-certificates-out-going-api
+  name: Amazon IoT Core Certificates Out Going API
+  description: The Certificates Out Going API from Amazon IoT Core — 1 operation(s) for certificates out going.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Certificates Out Going
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-certificates-out-going-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-outgoing-certificates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-outgoing-certificates-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-confirmdestination-api
+  name: Amazon IoT Core Confirmdestination API
+  description: The Confirmdestination API from Amazon IoT Core — 1 operation(s) for confirmdestination.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Confirmdestination
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-confirmdestination-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-confirm-topic-rule-destination-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-confirm-topic-rule-destination-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-custom-metric-api
+  name: Amazon IoT Core Custom Metric API
+  description: The Custom Metric API from Amazon IoT Core — 1 operation(s) for custom metric.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Custom Metric
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-custom-metric-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-custom-metric-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-custom-metric-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-custom-metric-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-custom-metric-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-custom-metric-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-custom-metrics-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-custom-metrics-api
+  name: Amazon IoT Core Custom Metrics API
+  description: The Custom Metrics API from Amazon IoT Core — 1 operation(s) for custom metrics.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Custom Metrics
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-custom-metrics-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-custom-metrics-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-custom-metrics-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-default-authorizer-api
+  name: Amazon IoT Core Default Authorizer API
+  description: The Default Authorizer API from Amazon IoT Core — 1 operation(s) for default authorizer.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Default Authorizer
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-default-authorizer-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-set-default-authorizer-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-set-default-authorizer-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-default-authorizer-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-clear-default-authorizer-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-clear-default-authorizer-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-destinations-api
+  name: Amazon IoT Core Destinations API
+  description: The Destinations API from Amazon IoT Core — 2 operation(s) for destinations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Destination
+  tags_raw:
+  - Destinations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-destinations-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-topic-rule-destination-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-destination-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-destination-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-topic-rule-destinations-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-topic-rule-destinations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-topic-rule-destination-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-detect-api
+  name: Amazon IoT Core Detect API
+  description: The Detect API from Amazon IoT Core — 4 operation(s) for detect.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Detect
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-detect-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-start-detect-mitigation-actions-task-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-detect-mitigation-actions-executions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-detect-mitigation-actions-tasks-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-detect-mitigation-actions-tasks-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-detect-mitigation-actions-executions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-cancel-detect-mitigation-actions-task-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-dimensions-api
+  name: Amazon IoT Core Dimensions API
+  description: The Dimensions API from Amazon IoT Core — 2 operation(s) for dimensions.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Dimensions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-dimensions-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-dimension-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-dimension-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-dimension-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-dimension-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-dimensions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-dimensions-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-dynamic-thing-groups-api
+  name: Amazon IoT Core Dynamic Thing Groups API
+  description: The Dynamic Thing Groups API from Amazon IoT Core — 1 operation(s) for dynamic thing groups.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Dynamic Thing Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-dynamic-thing-groups-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-dynamic-thing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-dynamic-thing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-dynamic-thing-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-dynamic-thing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-dynamic-thing-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-dynamic-thing-group-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-effective-policies-api
+  name: Amazon IoT Core Effective Policies API
+  description: The Effective Policies API from Amazon IoT Core — 1 operation(s) for effective policies.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Effective Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-effective-policies-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-effective-policies-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-effective-policies-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-endpoint-api
+  name: Amazon IoT Core Endpoint API
+  description: The Endpoint API from Amazon IoT Core — 1 operation(s) for endpoint.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags: []
+  tags_raw:
+  - Endpoint
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-endpoint-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-endpoint-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-endpoint-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-event-configurations-api
+  name: Amazon IoT Core Event Configurations API
+  description: The Event Configurations API from Amazon IoT Core — 1 operation(s) for event configurations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Event Configurations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-event-configurations-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-resource-event-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-resource-event-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-resource-event-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-event-configurations-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-event-configurations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-event-configurations-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-fleet-metric-api
+  name: Amazon IoT Core Fleet Metric API
+  description: The Fleet Metric API from Amazon IoT Core — 1 operation(s) for fleet metric.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Fleet Metric
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-fleet-metric-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-fleet-metric-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-fleet-metric-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-fleet-metric-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-fleet-metrics-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-fleet-metrics-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-fleet-metric-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-fleet-metrics-api
+  name: Amazon IoT Core Fleet Metrics API
+  description: The Fleet Metrics API from Amazon IoT Core — 1 operation(s) for fleet metrics.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Fleet Metrics
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-fleet-metrics-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-fleet-metrics-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-fleet-metrics-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-indexing-api
+  name: Amazon IoT Core Indexing API
+  description: The Indexing API from Amazon IoT Core — 1 operation(s) for indexing.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Indexing
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-indexing-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-indexing-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-indexing-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-indexing-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-indexing-configuration-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-indices-api
+  name: Amazon IoT Core Indices API
+  description: The Indices API from Amazon IoT Core — 7 operation(s) for indices.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Indices
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-indices-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-index-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-search-index-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-statistics-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-buckets-aggregation-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-percentiles-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-search-index-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-job-templates-api
+  name: Amazon IoT Core Job Templates API
+  description: The Job Templates API from Amazon IoT Core — 2 operation(s) for job templates.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Job Templates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-job-templates-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-job-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-job-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-job-templates-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-job-templates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-job-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-job-template-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-jobs-api
+  name: Amazon IoT Core Jobs API
+  description: The Jobs API from Amazon IoT Core — 6 operation(s) for jobs.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Job
+  tags_raw:
+  - Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-jobs-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-job-execution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-job-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-keys-and-certificate-api
+  name: Amazon IoT Core Keys And Certificate API
+  description: The Keys And Certificate API from Amazon IoT Core — 1 operation(s) for keys and certificate.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Keys And Certificate
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-keys-and-certificate-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-keys-and-certificate-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-keys-and-certificate-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-managed-job-templates-api
+  name: Amazon IoT Core Managed Job Templates API
+  description: The Managed Job Templates API from Amazon IoT Core — 2 operation(s) for managed job templates.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Managed Job Templates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-managed-job-templates-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-managed-job-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-managed-job-templates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-managed-job-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-managed-job-templates-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-mitigationactions-api
+  name: Amazon IoT Core Mitigationactions API
+  description: The Mitigationactions API from Amazon IoT Core — 2 operation(s) for mitigationactions.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Mitigationactions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-mitigationactions-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-mitigation-action-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-mitigation-action-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-mitigation-actions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-mitigation-action-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-mitigation-actions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-mitigation-action-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-policies-api
+  name: Amazon IoT Core Policies API
+  description: The Policies API from Amazon IoT Core — 4 operation(s) for policies.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-policies-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-policy-version-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-policy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-policy-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-policy-version-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-policy-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-policy-targets-api
+  name: Amazon IoT Core Policy Targets API
+  description: The Policy Targets API from Amazon IoT Core — 1 operation(s) for policy targets.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Policy Targets
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-policy-targets-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-targets-for-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-targets-for-policy-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-principal-policies-api
+  name: Amazon IoT Core Principal Policies API
+  description: The Principal Policies API from Amazon IoT Core — 1 operation(s) for principal policies.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Principal Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-principal-policies-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-principal-policies-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-detach-principal-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-attach-principal-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-principal-policies-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-principals-api
+  name: Amazon IoT Core Principals API
+  description: The Principals API from Amazon IoT Core — 1 operation(s) for principals.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Principals
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-principals-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-principal-things-v2-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-attach-thing-principal-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-principals-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-principal-things-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-principal-things-v2-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-detach-thing-principal-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-provisioning-templates-api
+  name: Amazon IoT Core Provisioning Templates API
+  description: The Provisioning Templates API from Amazon IoT Core — 5 operation(s) for provisioning templates.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Provisioning Templates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-provisioning-templates-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-provisioning-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-provisioning-template-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-provisioning-template-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-provisioning-template-version-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-provisioning-template-version-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-provisioning-template-version-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-registrationcode-api
+  name: Amazon IoT Core Registrationcode API
+  description: The Registrationcode API from Amazon IoT Core — 1 operation(s) for registrationcode.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Registrationcode
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-registrationcode-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-registration-code-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-registration-code-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-registration-code-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-registration-code-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-reject-certificate-transfer-api
+  name: Amazon IoT Core Reject Certificate Transfer API
+  description: The Reject Certificate Transfer API from Amazon IoT Core — 1 operation(s) for reject certificate transfer.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Reject Certificate Transfer
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-reject-certificate-transfer-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-reject-certificate-transfer-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-role-aliases-api
+  name: Amazon IoT Core Role Aliases API
+  description: The Role Aliases API from Amazon IoT Core — 2 operation(s) for role aliases.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Role Aliases
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-role-aliases-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-role-alias-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-role-alias-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-role-aliases-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-role-aliases-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-role-alias-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-role-alias-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-rules-api
+  name: Amazon IoT Core Rules API
+  description: The Rules API from Amazon IoT Core — 4 operation(s) for rules.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Rules
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-rules-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-topic-rule-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-topic-rules-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-topic-rules-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-replace-topic-rule-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-topic-rule-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-enable-topic-rule-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-security-profile-behaviors-api
+  name: Amazon IoT Core Security Profile Behaviors API
+  description: The Security Profile Behaviors API from Amazon IoT Core — 1 operation(s) for security profile behaviors.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Security Profile Behaviors
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-security-profile-behaviors-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-validate-security-profile-behaviors-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-validate-security-profile-behaviors-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-security-profiles-api
+  name: Amazon IoT Core Security Profiles API
+  description: The Security Profiles API from Amazon IoT Core — 4 operation(s) for security profiles.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Security Profiles
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-security-profiles-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-security-profile-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-security-profile-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-security-profile-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-security-profile-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-security-profiles-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-shadows-api
+  name: Amazon IoT Core Shadows API
+  description: Operations for managing device shadows
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Shadows
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-shadows-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-thing-shadow-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-thing-shadow-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-thing-shadow-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-thing-shadow-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-get-thing-shadow-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-thing-shadow-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-streams-api
+  name: Amazon IoT Core Streams API
+  description: The Streams API from Amazon IoT Core — 2 operation(s) for streams.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Streams
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-streams-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-stream-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-stream-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-streams-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-stream-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-stream-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-streams-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-tags-api
+  name: Amazon IoT Core Tags API
+  description: The Tags API from Amazon IoT Core — 1 operation(s) for tags.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-tags-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-api-iotdeviceadvisor-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-api-iotdeviceadvisor-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-tags-for-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-tags-for-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-api-iotwireless-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-tag-resource-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-target-policies-api
+  name: Amazon IoT Core Target Policies API
+  description: The Target Policies API from Amazon IoT Core — 1 operation(s) for target policies.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Target Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-target-policies-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-attach-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-detach-policy-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-test-authorization-api
+  name: Amazon IoT Core Test Authorization API
+  description: The Test Authorization API from Amazon IoT Core — 1 operation(s) for test authorization.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Test Authorization
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-test-authorization-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-test-authorization-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-test-authorization-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-thing-groups-api
+  name: Amazon IoT Core Thing Groups API
+  description: The Thing Groups API from Amazon IoT Core — 6 operation(s) for thing groups.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Thing Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-thing-groups-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-thing-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-add-thing-to-thing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-thing-groups-for-thing-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-groups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-things-in-thing-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-thing-group-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-thing-registration-tasks-api
+  name: Amazon IoT Core Thing Registration Tasks API
+  description: The Thing Registration Tasks API from Amazon IoT Core — 4 operation(s) for thing registration tasks.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Thing Registration Tasks
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-thing-registration-tasks-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-thing-registration-task-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-start-thing-registration-task-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-registration-task-reports-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-registration-tasks-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-registration-task-reports-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-registration-tasks-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-thing-types-api
+  name: Amazon IoT Core Thing Types API
+  description: The Thing Types API from Amazon IoT Core — 3 operation(s) for thing types.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Thing Types
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-thing-types-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-types-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-thing-type-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-thing-type-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-deprecate-thing-type-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-thing-types-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-create-thing-type-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-things-api
+  name: Amazon IoT Core Things API
+  description: The Things API from Amazon IoT Core — 9 operation(s) for things.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Things
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-things-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-delete-job-execution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-cancel-job-execution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-describe-thing-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-job-executions-for-thing-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-things-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-update-thing-request-schema.json
+- aid: amazon-iot-core:amazon-iot-core-transfer-certificate-api
+  name: Amazon IoT Core Transfer Certificate API
+  description: The Transfer Certificate API from Amazon IoT Core — 1 operation(s) for transfer certificate.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Transfer Certificate
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-transfer-certificate-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-transfer-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-transfer-certificate-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-untag-api
+  name: Amazon IoT Core Untag API
+  description: The Untag API from Amazon IoT Core — 1 operation(s) for untag.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Untag
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-untag-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-untag-resource-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-violations-api
+  name: Amazon IoT Core Violations API
+  description: The Violations API from Amazon IoT Core — 1 operation(s) for violations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Violations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-violations-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-put-verification-state-on-violation-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-put-verification-state-on-violation-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-metric-values-api
+  name: Amazon IoT Core Metric Values API
+  description: The Metric Values API from Amazon IoT Core — 1 operation(s) for metric values.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Metric Values
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-metric-values-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-metric-values-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-metric-values-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-policy-principals-api
+  name: Amazon IoT Core Policy Principals API
+  description: The Policy Principals API from Amazon IoT Core — 1 operation(s) for policy principals.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Policy Principals
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-policy-principals-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-policy-principals-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-policy-principals-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-security-profiles-for-target-api
+  name: Amazon IoT Core Security Profiles For Target API
+  description: The Security Profiles For Target API from Amazon IoT Core — 1 operation(s) for security profiles for target.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Security Profiles For Target
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-security-profiles-for-target-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-security-profiles-for-target-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-security-profiles-for-target-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-violation-events-api
+  name: Amazon IoT Core Violation Events API
+  description: The Violation Events API from Amazon IoT Core — 1 operation(s) for violation events.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Violation Events
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-violation-events-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-violation-events-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-core-list-violation-events-response-schema.json
+- aid: amazon-iot-core:amazon-iot-core-certificate-providers-api
+  name: Amazon IoT Core Iot Core Certificate Providers API
+  description: The Iot Core Certificate Providers API from Amazon IoT Core — 2 operation(s) for iot core certificate providers.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Certificate Providers
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-certificate-providers-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-command-executions-api
+  name: Amazon IoT Core Iot Core Command Executions API
+  description: The Iot Core Command Executions API from Amazon IoT Core — 2 operation(s) for iot core command executions.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Command Executions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-command-executions-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-commands-api
+  name: Amazon IoT Core Iot Core Commands API
+  description: The Iot Core Commands API from Amazon IoT Core — 2 operation(s) for iot core commands.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Commands
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-commands-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-operations-api
+  name: Amazon IoT Core Iot Core Operations API
+  description: The Iot Core Operations API from Amazon IoT Core — 13 operation(s) for iot core operations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-operations-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-packages-api
+  name: Amazon IoT Core Iot Core Packages API
+  description: The Iot Core Packages API from Amazon IoT Core — 2 operation(s) for iot core packages.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Packages
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-packages-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-versions-api
+  name: Amazon IoT Core Iot Core Versions API
+  description: The Iot Core Versions API from Amazon IoT Core — 2 operation(s) for iot core versions.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Versions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-versions-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-data-api
+  name: Amazon IoT Core Iot Core Data API
+  description: The Iot Core Data API from Amazon IoT Core — 2 operation(s) for iot core data.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Data
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-data-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-device-profiles-api
+  name: Amazon IoT Core Iot Core Device Profiles API
+  description: The Iot Core Device Profiles API from Amazon IoT Core — 2 operation(s) for iot core device profiles.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Device Profiles
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-device-profiles-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-fuota-tasks-api
+  name: Amazon IoT Core Iot Core Fuota Tasks API
+  description: The Iot Core Fuota Tasks API from Amazon IoT Core — 2 operation(s) for iot core fuota tasks.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Fuota Tasks
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-fuota-tasks-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-log-levels-api
+  name: Amazon IoT Core Iot Core Log Levels API
+  description: The Iot Core Log Levels API from Amazon IoT Core — 2 operation(s) for iot core log levels.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Log Levels
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-log-levels-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-multicast-groups-api
+  name: Amazon IoT Core Iot Core Multicast Groups API
+  description: The Iot Core Multicast Groups API from Amazon IoT Core — 4 operation(s) for iot core multicast groups.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Multicast Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-multicast-groups-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-network-analyzer-configurations-api
+  name: Amazon IoT Core Iot Core Network Analyzer Configurations API
+  description: The Iot Core Network Analyzer Configurations API from Amazon IoT Core — 2 operation(s) for iot core network analyzer configurations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Network Analyzer Configurations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-network-analyzer-configurations-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-partner-accounts-api
+  name: Amazon IoT Core Iot Core Partner Accounts API
+  description: The Iot Core Partner Accounts API from Amazon IoT Core — 2 operation(s) for iot core partner accounts.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Partner Accounts
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-partner-accounts-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-position-configurations-api
+  name: Amazon IoT Core Iot Core Position Configurations API
+  description: The Iot Core Position Configurations API from Amazon IoT Core — 2 operation(s) for iot core position configurations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Position Configurations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-position-configurations-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-service-profiles-api
+  name: Amazon IoT Core Iot Core Service Profiles API
+  description: The Iot Core Service Profiles API from Amazon IoT Core — 2 operation(s) for iot core service profiles.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Service Profiles
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-service-profiles-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-session-api
+  name: Amazon IoT Core Iot Core Session API
+  description: The Iot Core Session API from Amazon IoT Core — 1 operation(s) for iot core session.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Session
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-session-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-suitedefinitions-api
+  name: Amazon IoT Core Iot Core Suitedefinitions API
+  description: The Iot Core Suitedefinitions API from Amazon IoT Core — 2 operation(s) for iot core suitedefinitions.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Suitedefinitions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-suitedefinitions-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-suiteruns-api
+  name: Amazon IoT Core Iot Core Suiteruns API
+  description: The Iot Core Suiteruns API from Amazon IoT Core — 3 operation(s) for iot core suiteruns.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Suiteruns
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-suiteruns-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-tasks-api
+  name: Amazon IoT Core Iot Core Tasks API
+  description: The Iot Core Tasks API from Amazon IoT Core — 1 operation(s) for iot core tasks.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Tasks
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-tasks-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-wireless-device-import-task-api
+  name: Amazon IoT Core Iot Core Wireless Device Import Task API
+  description: The Iot Core Wireless Device Import Task API from Amazon IoT Core — 2 operation(s) for iot core wireless device import task.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Wireless Device Import Task
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-wireless-device-import-task-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-wireless-devices-api
+  name: Amazon IoT Core Iot Core Wireless Devices API
+  description: The Iot Core Wireless Devices API from Amazon IoT Core — 5 operation(s) for iot core wireless devices.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Wireless Devices
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-wireless-devices-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-wireless-gateway-task-definitions-api
+  name: Amazon IoT Core Iot Core Wireless Gateway Task Definitions API
+  description: The Iot Core Wireless Gateway Task Definitions API from Amazon IoT Core — 2 operation(s) for iot core wireless gateway task definitions.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Wireless Gateway Task Definitions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-wireless-gateway-task-definitions-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-wireless-gateways-api
+  name: Amazon IoT Core Iot Core Wireless Gateways API
+  description: The Iot Core Wireless Gateways API from Amazon IoT Core — 3 operation(s) for iot core wireless gateways.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Iot Core Wireless Gateways
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-wireless-gateways-api-openapi.yml
+- aid: amazon-iot-core:amazon-iot-core-domain-configurations-api
+  name: Amazon IoT Core Domain Configurations API
+  description: The Domain Configurations API from Amazon IoT Core — 2 operation(s) for domain configurations.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Domain Configurations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-domain-configurations-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+- aid: amazon-iot-core:amazon-iot-core-logging-options-api
+  name: Amazon IoT Core Logging Options API
+  description: The Logging Options API from Amazon IoT Core — 1 operation(s) for logging options.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - Logging Options
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-logging-options-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+- aid: amazon-iot-core:amazon-iot-core-ota-updates-api
+  name: Amazon IoT Core OTA Updates API
+  description: The OTA Updates API from Amazon IoT Core — 2 operation(s) for ota updates.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - OTA Updates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-ota-updates-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+- aid: amazon-iot-core:amazon-iot-core-v2-logging-level-api
+  name: Amazon IoT Core V2 Logging Level API
+  description: The V2 Logging Level API from Amazon IoT Core — 2 operation(s) for v2 logging level.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - V2 Logging Level
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-v2-logging-level-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
+- aid: amazon-iot-core:amazon-iot-core-v2-logging-options-api
+  name: Amazon IoT Core V2 Logging Options API
+  description: The V2 Logging Options API from Amazon IoT Core — 1 operation(s) for v2 logging options.
+  humanURL: https://aws.amazon.com/iot-core/
+  baseURL: https://iot.amazonaws.com
+  tags:
+  - V2 Logging Options
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-core-v2-logging-options-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot/latest/apireference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-core/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-core/faqs/
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 4
+  pass: local-v6

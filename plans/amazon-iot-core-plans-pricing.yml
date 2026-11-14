@@ -2,6 +2,7 @@
 generated: '2026-09-20'
 method: searched
 source: https://aws.amazon.com/iot-core/pricing/
+name: Amazon IoT Core API Plans
 sources:
 - https://aws.amazon.com/iot-core/pricing/
 provenance:
@@ -94,7 +95,7 @@ rate_limit_statements:
 - You can send and receive messages up to 128 KB in size. Messages are metered in 5 KB increments.
 - devices can send keep-alive (Ping) messages at frequencies ranging from 20 minutes to every 30 seconds
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid
