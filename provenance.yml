@@ -3011,7 +3011,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -3083,6 +3083,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   llms/amazon-iot-core-llms-provenance.yml:
     method: unknown
     evidence: no authorship recorded
@@ -3147,8 +3150,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-iot-core-confirmdestination-api-openapi.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-iot-core-custom-metric-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -3192,8 +3195,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-iot-core-fleet-metrics-api-openapi.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-iot-core-fuota-tasks-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -3604,9 +3607,6 @@ artifacts:
     evidence: declared in the artifact
   security/amazon-iot-core-vulnerability-disclosure.yml:
     method: searched
-    evidence: declared in the artifact
-  sla/amazon-iot-core-sla.yml:
-    method: generated
     evidence: declared in the artifact
   smithy/iot-2015-05-28.json:
     method: harvested
