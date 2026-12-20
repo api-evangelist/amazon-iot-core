@@ -1089,728 +1089,728 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-iot-core-accept-certificate-transfer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-add-thing-to-billing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-add-thing-to-thing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-api-iotdeviceadvisor-tag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-api-iotdeviceadvisor-untag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-api-iotwireless-untag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-attach-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-attach-principal-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-attach-thing-principal-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-cancel-certificate-transfer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-cancel-detect-mitigation-actions-task-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-cancel-job-execution-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-clear-default-authorizer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-clear-default-authorizer-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-confirm-topic-rule-destination-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-confirm-topic-rule-destination-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-authorizer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-certificate-from-csr-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-custom-metric-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-custom-metric-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-dimension-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-dynamic-thing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-dynamic-thing-group-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-fleet-metric-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-job-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-job-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-job-template-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-keys-and-certificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-keys-and-certificate-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-mitigation-action-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-mitigation-action-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-policy-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-policy-version-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-policy-version-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-provisioning-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-provisioning-template-version-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-provisioning-template-version-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-role-alias-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-role-alias-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-scheduled-audit-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-security-profile-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-stream-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-stream-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-thing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-thing-type-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-thing-type-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-topic-rule-destination-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-create-topic-rule-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-billing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-cacertificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-certificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-dynamic-thing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-dynamic-thing-group-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-fleet-metric-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-job-execution-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-job-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-job-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-registration-code-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-registration-code-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-thing-shadow-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-delete-thing-shadow-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-deprecate-thing-type-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-audit-mitigation-actions-task-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-billing-group-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-cacertificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-cacertificate-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-custom-metric-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-default-authorizer-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-dimension-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-endpoint-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-endpoint-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-event-configurations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-event-configurations-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-fleet-metric-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-index-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-job-template-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-managed-job-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-managed-job-template-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-mitigation-action-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-provisioning-template-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-provisioning-template-version-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-scheduled-audit-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-security-profile-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-thing-group-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-thing-registration-task-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-thing-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-describe-thing-type-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-detach-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-detach-principal-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-detach-thing-principal-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-enable-topic-rule-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-behavior-model-training-summaries-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-behavior-model-training-summaries-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-buckets-aggregation-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-destination-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-effective-policies-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-effective-policies-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-indexing-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-indexing-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-percentiles-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-policy-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-policy-version-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-registration-code-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-registration-code-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-resource-event-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-resource-event-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-statistics-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-thing-shadow-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-thing-shadow-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-get-topic-rule-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-active-violations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-active-violations-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-attached-policies-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-attached-policies-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-audit-findings-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-authorizers-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-authorizers-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-billing-groups-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-cacertificates-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-cacertificates-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-certificates-by-carequest-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-certificates-by-caresponse-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-certificates-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-custom-metrics-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-custom-metrics-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-detect-mitigation-actions-executions-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-detect-mitigation-actions-executions-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-detect-mitigation-actions-tasks-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-detect-mitigation-actions-tasks-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-dimensions-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-dimensions-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-fleet-metrics-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-fleet-metrics-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-job-executions-for-thing-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-job-templates-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-job-templates-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-jobs-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-managed-job-templates-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-managed-job-templates-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-metric-values-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-metric-values-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-mitigation-actions-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-mitigation-actions-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-outgoing-certificates-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-outgoing-certificates-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-policy-principals-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-policy-principals-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-principal-policies-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-principal-policies-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-principal-things-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-principal-things-v2-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-principal-things-v2-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-role-aliases-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-role-aliases-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-security-profiles-for-target-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-security-profiles-for-target-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-security-profiles-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-streams-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-streams-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-tags-for-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-tags-for-resource-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-targets-for-policy-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-targets-for-policy-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-groups-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-principals-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-registration-task-reports-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-registration-task-reports-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-registration-tasks-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-registration-tasks-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-types-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-thing-types-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-things-in-billing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-things-in-thing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-things-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-topic-rule-destinations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-topic-rule-destinations-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-topic-rules-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-topic-rules-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-violation-events-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-list-violation-events-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-put-verification-state-on-violation-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-put-verification-state-on-violation-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-register-cacertificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-register-cacertificate-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-register-certificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-register-certificate-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-register-certificate-without-carequest-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-register-certificate-without-caresponse-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-reject-certificate-transfer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-replace-topic-rule-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-iot-core-search-index-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-search-index-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-set-default-authorizer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-set-default-authorizer-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-start-detect-mitigation-actions-task-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-start-thing-registration-task-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-tag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-test-authorization-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-test-authorization-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-test-invoke-authorizer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-test-invoke-authorizer-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-transfer-certificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-transfer-certificate-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-untag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-untag-resource-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-account-audit-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-authorizer-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-billing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-cacertificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-certificate-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-custom-metric-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-custom-metric-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-destination-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-dimension-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-dimension-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-dynamic-thing-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-dynamic-thing-group-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-event-configurations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-fleet-metric-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-indexing-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-indexing-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-job-execution-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-mitigation-action-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-provisioning-template-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-resource-event-configuration-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-role-alias-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-role-alias-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-scheduled-audit-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-security-profile-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-security-profile-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-stream-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-stream-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-thing-groups-for-thing-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-thing-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-thing-shadow-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-thing-shadow-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-update-topic-rule-destination-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-validate-security-profile-behaviors-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-iot-core-validate-security-profile-behaviors-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/iot-core-abort-criteria-list-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -3020,6 +3020,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -3084,6 +3087,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/amazon-iot-core-llms-provenance.yml:
